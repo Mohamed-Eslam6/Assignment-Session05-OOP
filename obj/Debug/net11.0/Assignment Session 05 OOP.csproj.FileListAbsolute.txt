@@ -1,0 +1,16 @@
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\bin\Debug\net11.0\Assignment Session 05 OOP.exe
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\bin\Debug\net11.0\Assignment Session 05 OOP.deps.json
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\bin\Debug\net11.0\Assignment Session 05 OOP.runtimeconfig.json
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\bin\Debug\net11.0\Assignment Session 05 OOP.runtimeconfig.dev.json
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\bin\Debug\net11.0\Assignment Session 05 OOP.dll
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\bin\Debug\net11.0\Assignment Session 05 OOP.pdb
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.AssemblyInfoInputs.cache
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.AssemblyInfo.cs
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.csproj.CoreCompileInputs.cache
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.dll
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\refint\Assignment Session 05 OOP.dll
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.pdb
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignment Session 05 OOP.genruntimeconfig.cache
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\ref\Assignment Session 05 OOP.dll
+D:\Route\CSharp\OOP\Session 05\Assignment\Assignment Session 05 OOP\obj\Debug\net11.0\Assignme.6991D442.Up2Date
